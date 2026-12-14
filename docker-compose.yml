@@ -1,0 +1,23 @@
+version: "3.9"
+
+services:
+  smartflow-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - AUTH_SECRET=${AUTH_SECRET:-change-me-in-production}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - SMARTFLOW_DB_PATH=/data/smartflow.db
+    volumes:
+      - smartflow_data:/data
+      - smartflow_uploads:/app/uploads
+    restart: unless-stopped
+
+volumes:
+  smartflow_data:
+  smartflow_uploads:

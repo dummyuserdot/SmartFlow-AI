@@ -1,0 +1,6 @@
+{
+  "name": "SmartFlow AI",
+  "description": "Intelligent Traffic Management, Vehicle Detection, Congestion Prediction & Adaptive Signal Optimization Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
